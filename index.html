@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ur cutiee shawkyyyy</title>
+<meta name="claude:search" content="A cute pink page showing the message ur cutiee shawkyyyy. Tap anywhere to make hearts pop up.">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffd6e8;--ink:#7a1148;--heart:#ff3d88;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#3a0b26;--ink:#ffd6e8;--heart:#ff6ba6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#3a0b26;--ink:#ffd6e8;--heart:#ff6ba6;color-scheme:dark}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:Chewy,"Comic Sans MS",cursive;overflow:hidden;user-select:none}
+h1{font-weight:400;font-size:clamp(2.6rem,12vw,7rem);line-height:1.05;margin:0 5vw;overflow-wrap:anywhere}
+button{margin-top:2rem;font:inherit;font-size:1.3rem;background:var(--heart);color:var(--bg);border:0;border-radius:99px;padding:.7rem 1.8rem;cursor:pointer}
+.h{position:fixed;color:var(--heart);pointer-events:none;animation:up 1.6s ease-out forwards}
+@keyframes up{to{transform:translateY(-35vh) rotate(20deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.h{animation-duration:.01s}}
+</style>
+</head>
+<body>
+<div id="cover" role="button" tabindex="0" onclick="this.remove()" onkeydown="if(event.key==='Enter'||event.key===' ')this.remove()" style="position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer">
+<div style="font-size:clamp(7rem,40vw,13rem);line-height:1">💌</div>
+<p style="font-size:1.6rem">you have a message, tap to open</p>
+</div>
+<h1>ur cutiee shawkyyyy 💕</h1>
+<button>Send hearts</button>
+<p style="font-size:1.2rem;margin-top:1.5rem">made by Malak</p>
+<script>
+function heart(x,y){
+  const h=document.createElement('div');
+  h.className='h';h.textContent='♥';
+  h.style.cssText=`left:${x}px;top:${y}px;font-size:${20+Math.random()*40}px`;
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),1600);
+}
+addEventListener('click',e=>{
+  for(let i=0;i<10;i++)heart((e.clientX||innerWidth/2)+Math.random()*120-60,(e.clientY||innerHeight/2)+Math.random()*60-30);
+});
+</script>
+</body>
+</html>
